@@ -1,4 +1,4 @@
-1.Télécharger le serveur WAMP suivant :
+1.**Télécharger le serveur WAMP** suivant :
 http://www.uwamp.com/file/UwAmp.exe
 
 Ce logiciel vous permettra de faire fonctionner l'application OKOVISION. En effet, il va installer Apache + Php + Mysql. Ces 3 logiciels sont nécessaires pour exécuter des applications de type Web.
