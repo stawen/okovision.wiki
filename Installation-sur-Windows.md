@@ -1,5 +1,3 @@
-##Installation sur Windows
-
 ###Télécharger le serveur WAMP suivant :
 http://www.uwamp.com/file/UwAmp.exe
 
