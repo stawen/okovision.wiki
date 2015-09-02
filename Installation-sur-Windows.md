@@ -73,3 +73,4 @@ Vous devriez voir cette page
 
 ![](http://okovision.dronek.com/wiki/windows/w-0080-oko.png)
 
+Ci vous avez cette page, vous pouvez configurer Okovision
