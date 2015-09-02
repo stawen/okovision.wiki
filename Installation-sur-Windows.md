@@ -17,7 +17,7 @@ Il est préférable d'installation Okovision sur une serveur linux (Rapsberry, N
 
 Vous devez choisir l'emplacement d'installation, je l'ai mis à la racine du D:, mais vous pouvez le mettre sur la racine du C:
 
-![](http://okovision.dronek.com/wiki/windows/w-0040-wamp.png)
+
 ![](http://okovision.dronek.com/wiki/windows/w-0050-wamp.png)
 
 4.**Lancer le serveur Uwamp** via l'icone sur votre bureau
@@ -47,6 +47,7 @@ le fichier doit etre celui-ci (au numero de version pret)
 Aller dans le repertoire www et creer dedans un repetoire avec le nom "okovision"
 ![](http://okovision.dronek.com/wiki/windows/w-0020-oko.png)
 ![](http://okovision.dronek.com/wiki/windows/w-0030-oko.png)
+![](http://okovision.dronek.com/wiki/windows/w-0040-oko.png)
 
 3.**Copie des fichiers** de l'application 
 
@@ -56,10 +57,10 @@ Double cliquez sur le zip que vous avez téléchargé
 
 Descendez dans le répertoire jusqu’à voir la liste ci-dessous. Sélectionnez tous et faites "copier"
 
-![](http://okovision.dronek.com/wiki/windows/w-0040-oko.png)
-
-4.aa
+4.**Retourner dans Uwamp**
+Aller dans le repertoire okovision que vous avez creer a l'étape 2 et faite "coller"
 ![](http://okovision.dronek.com/wiki/windows/w-0050-oko.png)
+
 ![](http://okovision.dronek.com/wiki/windows/w-0060-oko.png)
 ![](http://okovision.dronek.com/wiki/windows/w-0070-oko.png)
 
