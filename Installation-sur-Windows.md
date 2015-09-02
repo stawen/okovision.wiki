@@ -38,13 +38,28 @@ Pour + d'info sur Uwamp : http://www.uwamp.com/fr/?page=doc
 1.**Télécharger** l'application
 https://github.com/stawen/okovision/zipball/master
 
+le fichier doit etre celui-ci (au numero de version pret)
+
 ![](http://okovision.dronek.com/wiki/windows/w-0010-oko.png)
+
+2.**Creation du repertoire** Okovision
+
+Aller dans le repertoire www et creer dedans un repetoire avec le nom "okovision"
 ![](http://okovision.dronek.com/wiki/windows/w-0020-oko.png)
 ![](http://okovision.dronek.com/wiki/windows/w-0030-oko.png)
+
+3.**Copie des fichiers** de l'application 
+
+Double cliquez sur le zip que vous avez téléchargé
+
+![](http://okovision.dronek.com/wiki/windows/w-0010-oko.png)
+
+Descendez dans le répertoire jusqu’à voir la liste ci-dessous. Sélectionnez tous et faites "copier"
+
 ![](http://okovision.dronek.com/wiki/windows/w-0040-oko.png)
+
+4.aa
 ![](http://okovision.dronek.com/wiki/windows/w-0050-oko.png)
 ![](http://okovision.dronek.com/wiki/windows/w-0060-oko.png)
 ![](http://okovision.dronek.com/wiki/windows/w-0070-oko.png)
-![](http://okovision.dronek.com/wiki/windows/w-0080-oko.png)
-![](http://okovision.dronek.com/wiki/windows/w-0090-oko.png)
-![](http://okovision.dronek.com/wiki/windows/w-0100-oko.png)
+
