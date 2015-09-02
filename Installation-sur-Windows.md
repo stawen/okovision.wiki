@@ -12,6 +12,9 @@ Il est préférable d'installation Okovision sur une serveur linux (Rapsberry, N
 3.**Lancer l'installation** en suivant les instructions ci-dessous
 ![](http://okovision.dronek.com/wiki/windows/w-0020-wamp.png)
 ![](http://okovision.dronek.com/wiki/windows/w-0030-wamp.png)
+
+Vous devez choisir l'emplacement d'installation, je l'ai mis à la racine du D:, mais vous pouvez le mettre sur la racine du C:
+
 ![](http://okovision.dronek.com/wiki/windows/w-0040-wamp.png)
 ![](http://okovision.dronek.com/wiki/windows/w-0050-wamp.png)
 
