@@ -7,9 +7,11 @@ Ce logiciel vous permettra de faire fonctionner l'application OKOVISION. En effe
 Il est préférable d'installation Okovision sur une serveur linux (Rapsberry, Nas, etc) que sur une ordinateur de bureau sous windows. Mais si vous n'avez que cela, voici la solution.
 
 2.**Double cliquez sur le fichier télécharger**
+
 ![](http://okovision.dronek.com/wiki/windows/w-0010-wamp.png)
 
 3.**Lancer l'installation** en suivant les instructions ci-dessous
+
 ![](http://okovision.dronek.com/wiki/windows/w-0020-wamp.png)
 ![](http://okovision.dronek.com/wiki/windows/w-0030-wamp.png)
 
@@ -19,9 +21,11 @@ Vous devez choisir l'emplacement d'installation, je l'ai mis à la racine du D:,
 ![](http://okovision.dronek.com/wiki/windows/w-0050-wamp.png)
 
 4.**Lancer le serveur Uwamp** via l'icone sur votre bureau
+
 ![](http://okovision.dronek.com/wiki/windows/w-0060-wamp.png)
 
 5.**Modifier les préferences**
+
 ![](http://okovision.dronek.com/wiki/windows/w-0070-wamp.png)
 ![](http://okovision.dronek.com/wiki/windows/w-0080-wamp.png)
 
