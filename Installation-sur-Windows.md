@@ -1,5 +1,5 @@
 Ce tuto vous présente comment installer okovision sur un ordinateur personnel sous Windows
-
+##Installation des prérequis (Apache + Mysql + Php)
 1.**Télécharger le serveur WAMP** suivant :
 http://www.uwamp.com/file/UwAmp.exe
 
@@ -28,6 +28,11 @@ Vous devez choisir l'emplacement d'installation, je l'ai mis à la racine du D:,
 
 ![](http://okovision.dronek.com/wiki/windows/w-0070-wamp.png)
 ![](http://okovision.dronek.com/wiki/windows/w-0080-wamp.png)
+
+Vous pouvez laisser Uwamp comme cela pour le moment, nous y reviendrons.
+
+Pour + d'info sur Uwamp : http://www.uwamp.com/fr/?page=doc
+
 
 ###Télécharger Okovision
 https://github.com/stawen/okovision/zipball/master
