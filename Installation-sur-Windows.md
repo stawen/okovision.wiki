@@ -57,10 +57,19 @@ Double cliquez sur le zip que vous avez téléchargé
 
 Descendez dans le répertoire jusqu’à voir la liste ci-dessous. Sélectionnez tous et faites "copier"
 
-4.**Retourner dans Uwamp**
-Aller dans le repertoire okovision que vous avez creer a l'étape 2 et faite "coller"
 ![](http://okovision.dronek.com/wiki/windows/w-0050-oko.png)
 
+4.**Retourner dans Uwamp**
+
+Aller dans le repertoire okovision que vous avez creer a l'étape 2 et faite "coller"
+
 ![](http://okovision.dronek.com/wiki/windows/w-0060-oko.png)
-![](http://okovision.dronek.com/wiki/windows/w-0070-oko.png)
+
+5.**Tester le bon fonctionnement**
+
+Ouvrez votre navigateur Web et allez sur l'adresse http://localhost/okovision
+
+Vous devriez voir cette page
+
+![](http://okovision.dronek.com/wiki/windows/w-0080-oko.png)
 
