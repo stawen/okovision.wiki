@@ -1,6 +1,6 @@
 ## Installation
-* Sous windows
 * Sous Linux (RPI / nas / autres)
+* chez un hebergeur gratuit (ici hostinger)
 
 
 
