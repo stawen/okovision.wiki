@@ -5,12 +5,15 @@
 Votre livebox (si vous n'avez pas une livebox pro) changed d'adresse ip regulierement. Cela n'est pas pratique. Alors orange a implementé dans leur box  un plugin permettant d'utiliser le service DynDns.
 
 Tout d'abord, allez sur le site https://www.noip.com/sign-up , creez un compte. Si vous vous appeler DUPOND, vous pouvez demander un nom de domaine dynamique du style "dupond.ddns.net". MAis vous faites comme vous voulez, il faut juste se rappeler du nom de domaine dynamique que vous allez choisir. 
-Dans le wiki je le nommerai <nom>.ddns.net
+Dans le wiki je le nommerai dupond.ddns.net
 
 et choisissez l'offre gratuite (free sign-up)
 Une fois le compte validé et créé, il vous faut parametrer la livebox
 
 ### Configurer la livebox pour le serice no-ip
+
+loggez-vous sur votre livebox http://livebox.home/
+Aller dans le menu "Configuration avancée"
 
 ![](http://okovision.dronek.com/wiki/livebox/forward-0010.png)
 
@@ -27,3 +30,9 @@ votre nom de domaine <nom>.ddns.net pointe sur votre livebox, donc sur rien. Pou
 
 
 
+![](http://okovision.dronek.com/wiki/livebox/forward-0020.png)
+![](http://okovision.dronek.com/wiki/livebox/forward-0030.png)
+![](http://okovision.dronek.com/wiki/livebox/forward-0040.png)
+![](http://okovision.dronek.com/wiki/livebox/forward-0050.png)
+![](http://okovision.dronek.com/wiki/livebox/forward-0060.png)
+![](http://okovision.dronek.com/wiki/livebox/forward-0070.png)
